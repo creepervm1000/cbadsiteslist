@@ -10,3 +10,5 @@ select-printer.com
 *.select-printer.com
 jkdigi.co
 *.jkdigi.co
+digitalblitzjk.com
+*.digitalblitzjk.com
