@@ -8,3 +8,5 @@ computeroids.us
 *.computeroids.us
 select-printer.com
 *.select-printer.com
+jkdigi.co
+*.jkdigi.co
