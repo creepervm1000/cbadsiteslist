@@ -1,0 +1,4 @@
+verifiedcaptcha.info
+*.verifiedcaptcha.info
+testcloudflare.work
+*.testcloudflare.work
